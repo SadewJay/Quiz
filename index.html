@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+    <title>Quiz </title>
+
+</head>
+<body>
+    <div class="container">
+        <!-- quiz -->
+        <div id="quizSection">
+            <div class="header">
+                <h1>📝 Online Quiz Challenge</h1>
+                <p>Test your knowledge About Web Devolopment!</p>
+            </div>
+
+            <div class="p-container">
+                <p> Answer all Questions on time and click Submit to see your results!  </p>
+            </div>
+
+            <div class="timer-box" id="timerBox">
+                ⏰ Time Remaining: <span id="timer">2:00</span>
+            </div>
+
+            <div class="status-bar">
+                <span class="status-item">Question: <span id="currentQ">1</span> / <span id="totalQ">5</span></span>
+                <span class="status-item">Answered: <span id="answeredCount">0</span></span>
+            </div>
+
+            <table class="progress-table">
+                <tr id="progressRow"></tr>
+            </table>
+
+            <div class="content">
+                <div class="question-box">
+                    <div class="question-number">Question <span id="qNum">1</span></div>
+                    <div class="question-text" id="questionText"></div>
+                </div>
+
+                <table class="options-table" id="optionsTable"></table>
+            </div>
+
+            <div class="button-bar">
+                <button class="btn btn-prev" id="prevBtn" onclick="previousQuestion()">« Previous</button>
+                <button class="btn btn-next" id="nextBtn" onclick="nextQuestion()">Next »</button>
+                <button class="btn btn-submit hidden" id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+            </div>
+        </div>
+
+        <!-- Results  -->
+        <div id="resultsSection" class="hidden">
+            <div class="header">
+                <h1>🏆 Quiz Results</h1>
+                <p>Here's how you performed!</p>
+            </div>
+
+            <div class="results-container">
+                <div class="score-box">
+                    <h2 id="scoreDisplay">0%</h2>
+                    <p id="scoreMessage">Keep trying!</p>
+                </div>
+
+                <table class="results-table" id="resultsTable"></table>
+
+                <div style="text-align: center;">
+                    <button class="btn-retry" onclick="retryQuiz()">🔄 Try Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+<footer>
+    <p>Online Quiz Challenge By @sadewjay</p>
+</footer>
+   
+</body>
+</html>

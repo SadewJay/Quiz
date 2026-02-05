@@ -1,0 +1,306 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            font-family: "Trebuchet MS", Arial, sans-serif;
+            padding: 20px;
+            background-color:  #ffe2fb;
+        }
+        /* H1{
+            text-align: center;
+        } */
+        .container {
+            background: white;
+            max-width: 750px;
+            margin: 0 auto;
+            border: 3px solid #003366;
+            border-radius: 0px;
+    
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            border-bottom: 3px solid #ffcc00;
+            background-color: rgb(65, 65, 2);
+        }
+
+        .header h1 {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 15px;
+            color: #ffcc00;
+        }
+
+        .timer-box {
+            background: #ffcc00;
+            color: #003366;
+            padding: 10px;
+            text-align: center;
+            border: 3px solid #ff9900;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .timer-box.warning {
+            background: #ff0000;
+            color: white;
+            border-color: #990000;
+            animation: blink 1s infinite;
+        }
+
+        .status-bar {
+            background: #f0f0f0;
+            padding: 10px;
+            border-bottom: 2px solid #cccccc;
+        }
+
+        .status-item {
+            display: inline-block;
+            margin-right: 20px;
+            font-weight: bold;
+            color: #003366;
+        }
+
+        .progress-table {
+            width: 100%;
+            background: #f0f0f0;
+            border: 2px solid #cccccc;
+        }
+
+        .progress-table td {
+            width: 20%;
+            height: 25px;
+            border: 1px solid #999999;
+            text-align: center;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .progress-table td:hover {
+            background: #ffcc00;
+        }
+
+        .progress-table td.active {
+            background: #0066cc;
+            color: white;
+        }
+
+        .progress-table td.answered {
+            background: #00cc00;
+            color: white;
+        }
+        .options-table td:hover{
+            background: #e5f0f3;
+        }
+        .content {
+            padding: 20px;
+        }
+
+        .question-box {
+            background: #e6f2ff;
+            border: 3px solid #0066cc;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .question-number {
+            background: #0066cc;
+            color: white;
+            padding: 5px 10px;
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 10px;
+            border: 2px solid #003366;
+        }
+
+        .question-text {
+            font-size: 18px;
+            color: #003366;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        .options-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .options-table tr {
+            cursor: pointer;
+        }
+
+        .options-table td {
+            padding: 12px;
+            border: 2px solid #cccccc;
+            background: white;
+            transition: all 0.2s;
+        }
+
+
+
+        .options-table tr.selected td {
+            background: #00cc00;
+            color: white;
+            border-color: #009900;
+            font-weight: bold;
+        }
+
+        .option-radio {
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        .button-bar {
+            background: #f0f0f0;
+            padding: 15px;
+            border-top: 3px solid #cccccc;
+            text-align: center;
+        }
+
+        .btn {
+            padding: 10px 25px;
+            font-size: 14px;
+            font-weight: bold;
+            border: 3px solid;
+            cursor: pointer;
+            margin: 0 5px;
+            font-family: "Trebuchet MS", Arial, sans-serif;
+            text-transform: uppercase;
+        }
+
+        .btn-prev {
+            background: #cccccc;
+            border-color: #999999;
+            color: #333333;
+        }
+
+
+
+        .btn-prev:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-next {
+            background: #0066cc;
+            border-color: #003366;
+            color: white;
+        }
+
+    
+
+        .btn-submit {
+            background: #ff9900;
+            border-color: #cc6600;
+            color: white;
+        }
+
+        .results-container {
+            padding: 20px;
+        }
+
+        .score-box {
+            background: #0066cc;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border: 5px solid #003366;
+            margin-bottom: 20px;
+        }
+
+        .score-box h2 {
+            font-size: 60px;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0px #003366;
+        }
+
+        .score-box p {
+            font-size: 20px;
+            color: #ffcc00;
+        }
+
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 3px solid #003366;
+            margin-bottom: 20px;
+        }
+
+        .results-table th {
+            background: #003366;
+            color: white;
+            padding: 10px;
+            text-align: left;
+            border: 2px solid #001a33;
+        }
+
+        .results-table td {
+            padding: 10px;
+            border: 2px solid #cccccc;
+        }
+
+        .results-table tr.correct {
+            background: #ccffcc;
+        }
+
+        .results-table tr.incorrect {
+            background: #ffcccc;
+        }
+
+        .correct-text {
+            color: #009900;
+            font-weight: bold;
+        }
+
+        .incorrect-text {
+            color: #cc0000;
+            font-weight: bold;
+        }
+
+        .btn-retry {
+            background: #00cc00;
+            border: 5px solid #009900;
+            color: white;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .p-container {
+            background: #ffcc00;
+            border: 2px solid #ff9900;
+            padding: 5px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+       footer {
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            background-color: rgb(255, 0, 191);
+            color: white;
+            text-align: center;
+        }
+     
+
+ 
